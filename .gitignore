@@ -3,6 +3,8 @@ __pycache__/
 .DS_Store
 literal/
 results/
+dist/
+.vercel/
 response.json
 
 # Local handoff archive and original assignment brief

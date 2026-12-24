@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "mkdir -p dist && cp report.html groups.csv products.csv review.csv summary.json dist/ && cp dist/report.html dist/index.html",
+  "outputDirectory": "dist"
+}
