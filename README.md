@@ -1,1 +1,0 @@
-# techahir_project
