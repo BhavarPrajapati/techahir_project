@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+literal/
+results/
+response.json
+
+# Local handoff archive and original assignment brief
+/Duplicate-Listing-Finder.zip
+/ml-2-duplicate-listing-finder.pdf

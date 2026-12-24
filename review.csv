@@ -1,0 +1,30 @@
+group_id,category,brand,model,variant,listings,sellers,min_inr,max_inr,confidence,review_reason,ids
+G-a57614fc061bc99c,Mobiles,Nexa,p8,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=black,4,4,18219,21529,review,Colour equivalence: black / midnight black,L-003 L-163 L-204 L-335
+G-f44041d77c37314a,Mobiles,Nexa,p8,pack=1 | condition=renewed | network=5G | memory=8GB RAM / 256GB storage | colour=black,3,3,12929,13809,review,Colour equivalence: black / midnight black,L-004 L-143 L-401
+G-cbe304e39c18171d,Mobiles,Zentro,z6,pack=1 | condition=new | network=unspecified | memory=6GB RAM / 128GB storage | colour=light blue,4,4,18049,20399,review,Colour equivalence: light blue / sky blue,L-019 L-084 L-201 L-478
+G-ee1ae245062f96fd,Mobiles,Nexa,p7,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=black,6,6,18069,21119,review,Colour equivalence: black / midnight black,L-037 L-062 L-074 L-145 L-288 L-383
+G-42d8a8783dfba55f,Mobiles,Nexa,note 11 pro,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=blue,3,3,28939,30569,review,Colour equivalence: blue / ocean blue,L-047 L-096 L-111
+G-a180375d409510db,Mobiles,Zentro,z5s,pack=1 | condition=new | network=unspecified | memory=6GB RAM / 128GB storage | colour=green,5,5,18489,20749,review,Colour equivalence: green / mint green,L-061 L-114 L-283 L-378 L-432
+G-f33b3d2b6aad646f,Mobiles,Nexa,p7 pro,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=black,3,3,25349,28979,review,Colour equivalence: black / midnight black,L-068 L-200 L-310
+G-9d844d1ea2fd4c87,Mobiles,Zentro,z6,pack=1 | condition=new | network=unspecified | memory=6GB RAM / 128GB storage | colour=green,4,4,18269,21909,review,Colour equivalence: green / mint green,L-071 L-258 L-316 L-326
+G-e7b905276408fa8f,Mobiles,Nexa,note 11,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=blue,2,2,19359,21129,review,Colour equivalence: blue / ocean blue,L-079 L-403
+G-fe0461299199de30,Mobiles,Nexa,note 11 pro,pack=1 | condition=renewed | network=5G | memory=8GB RAM / 256GB storage | colour=black,2,2,19229,21289,review,Colour equivalence: black / midnight black,L-095 L-385
+G-4b14b6a42632be44,Mobiles,Zentro,z5,pack=1 | condition=new | network=unspecified | memory=6GB RAM / 128GB storage | colour=green,2,2,18379,20389,review,Colour equivalence: green / mint green,L-105 L-131
+G-6c5b53136efa0c32,Mobiles,Nexa,p7,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=blue,6,6,18599,21519,review,Colour equivalence: blue / ocean blue,L-109 L-196 L-274 L-319 L-441 L-454
+G-a2f858f5f81167ec,Mobiles,Zentro,z5s,pack=1 | condition=new | network=unspecified | memory=6GB RAM / 128GB storage | colour=light blue,2,2,19159,19299,review,Colour equivalence: light blue / sky blue,L-124 L-252
+G-8fe7452aa51638ae,Mobiles,Nexa,note 11 pro,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=blue,3,3,27239,28739,review,Colour equivalence: blue / ocean blue,L-129 L-193 L-332
+G-009a9643be0ad2d4,Kitchen,Pristine,quickboil steel,pack=1 | condition=new | ml=1200,1,1,3179,3179,review,Check Steel edition against G-70f1f7ba53f177a0,L-159
+G-56a22eb71432b9f6,Mobiles,Nexa,note 11,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=black,4,4,19339,20869,review,Colour equivalence: black / midnight black,L-192 L-328 L-360 L-494
+G-11a8a84dc01ac1c0,Wearables,Kairo,fit 3,pack=1 | condition=renewed | mm=41 | colour=pink gold,3,3,2369,2649,review,Colour equivalence: pink gold / rose gold,L-197 L-278 L-480
+G-d94f4d813ed8ff24,Mobiles,Nexa,note 11 pro,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=black,4,4,26469,30709,review,Colour equivalence: black / midnight black,L-203 L-273 L-324 L-416
+G-62e14a69ec910a2e,Mobiles,Nexa,p7 pro,pack=1 | condition=renewed | network=5G | memory=8GB RAM / 256GB storage | colour=blue,3,3,20269,21459,review,Colour equivalence: blue / ocean blue,L-218 L-269 L-344
+G-e272a78404d9dfac,Mobiles,Nexa,p7 pro,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=blue,4,4,26949,30439,review,Colour equivalence: blue / ocean blue,L-219 L-284 L-391 L-410
+G-70f1f7ba53f177a0,Kitchen,Pristine,quickboil,pack=1 | condition=new | ml=1200,3,3,2729,3089,review,Check Steel edition against G-009a9643be0ad2d4,L-232 L-240 L-428
+G-0a6ab3283fd08928,Mobiles,Nexa,p7,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=black,5,5,18239,21649,review,Colour equivalence: black / midnight black,L-249 L-291 L-311 L-412 L-473
+G-35b7cd263427dfce,Mobiles,Nexa,note 11,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=black,3,3,19579,21879,review,Colour equivalence: black / midnight black,L-259 L-266 L-343
+G-fb0251d98238397d,Mobiles,Nexa,note 11,pack=1 | condition=renewed | network=5G | memory=8GB RAM / 256GB storage | colour=blue,5,5,13269,15149,review,Colour equivalence: blue / ocean blue,L-262 L-305 L-349 L-405 L-439
+G-0ece536f4e534744,Kitchen,Pristine,quickboil steel,pack=1 | condition=new | ml=1800,1,1,3019,3019,review,Check Steel edition against G-035e58a7398f1143,L-379
+G-3dd5a523ec1d2e4b,Mobiles,Zentro,z5,pack=1 | condition=new | network=unspecified | memory=4GB RAM / 64GB storage | colour=green,2,2,14509,16309,review,Colour equivalence: green / mint green,L-380 L-443
+G-035e58a7398f1143,Kitchen,Pristine,quickboil,pack=1 | condition=new | ml=1800,1,1,2919,2919,review,Check Steel edition against G-0ece536f4e534744,L-394
+G-3d9a062759499291,Home,Hydra,steel,pack=1 | condition=new | ml=750 | colour=black,2,2,909,929,review,Colour equivalence: black / matte black,L-419 L-468
+G-c53af1cfa1171134,Wearables,Kairo,fit 2,pack=1 | condition=new | mm=41 | colour=pink gold,2,2,3269,3519,review,Colour equivalence: pink gold / rose gold,L-474 L-479

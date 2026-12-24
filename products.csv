@@ -1,0 +1,171 @@
+group_id,category,brand,model,variant,listings,sellers,min_inr,max_inr,confidence,review_reason,ids
+G-37e3707b260212fa,Audio,Auralis,buds 4,pack=1 | condition=new | colour=lavender,4,4,1859,2149,high,,L-001 L-060 L-202 L-467
+G-769d0acd6624fe14,Electronics,Lumio,smartbulb,pack=1 | condition=new | watts=12,6,6,1379,1549,high,,L-002 L-175 L-216 L-337 L-450 L-497
+G-a57614fc061bc99c,Mobiles,Nexa,p8,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=black,4,4,18219,21529,review,Colour equivalence: black / midnight black,L-003 L-163 L-204 L-335
+G-f44041d77c37314a,Mobiles,Nexa,p8,pack=1 | condition=renewed | network=5G | memory=8GB RAM / 256GB storage | colour=black,3,3,12929,13809,review,Colour equivalence: black / midnight black,L-004 L-143 L-401
+G-3f7abff0f86744e0,Electronics,Clickr,m300,pack=1 | condition=new | colour=grey,2,2,1369,1399,high,,L-005 L-496
+G-83403f58ff22b942,Mobiles,Zentro,z5,pack=1 | condition=new | network=unspecified | memory=6GB RAM / 128GB storage | colour=graphite,5,5,19529,20219,high,,L-006 L-170 L-354 L-477 L-488
+G-20f32642f949c9a7,Mobiles,Nexa,note 11 pro,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=black,5,5,25899,30539,high,,L-007 L-053 L-183 L-275 L-466
+G-2474c54a2c57bf88,Mobiles,Nexa,note 11,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=silver,6,6,19279,21559,high,,L-008 L-117 L-270 L-353 L-368 L-389
+G-d4407c164ae64b4b,Mobiles,Nexa,note 11 pro,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=silver,4,4,26799,29349,high,,L-009 L-134 L-182 L-260
+G-20d4d6113f913bb8,Wearables,Kairo,band 5,pack=1 | condition=new | colour=pink,6,6,3449,3679,high,,L-010 L-032 L-098 L-116 L-470 L-471
+G-c980a19ca0e6ee96,Audio,Auralis,buds 3,pack=1 | condition=new | colour=black,4,4,1839,2169,high,,L-011 L-300 L-382 L-426
+G-6c9d212ec0622e2b,Electronics,Volta,powergo slim,pack=1 | condition=new | mah=20000 | colour=black,6,6,1689,1929,high,,L-012 L-040 L-172 L-236 L-350 L-456
+G-b05a5ab574f4adf7,Bags,Trekline,voyager 45,pack=1 | condition=new | colour=olive,6,6,1629,1979,high,,L-013 L-049 L-107 L-396 L-425 L-457
+G-b51ecd5be7325d1c,Electronics,Clickr,m300,pack=1 | condition=new | colour=black,4,4,1379,1529,high,,L-014 L-041 L-090 L-296
+G-82d4679cbc391a4c,Footwear,Trekline,runner 4,pack=1 | condition=new | uk=10 | colour=grey,5,5,2419,2739,high,,L-015 L-122 L-123 L-157 L-188
+G-37a43a594215fd71,Mobile Accessories,Shieldz,nexa p7,pack=1 | condition=new | colour=transparent | shockproof cover=shockproof cover,3,3,239,259,high,,L-016 L-362 L-365
+G-974e5288d12e0dcf,Bags,Trekline,voyager 45,pack=1 | condition=new | colour=black,3,3,1779,1889,high,,L-017 L-056 L-119
+G-0f4f5a4d0f4ab94d,Footwear,Trekline,runner 4,pack=1 | condition=new | uk=8 | colour=grey,3,3,2479,2679,high,,L-018 L-250 L-268
+G-cbe304e39c18171d,Mobiles,Zentro,z6,pack=1 | condition=new | network=unspecified | memory=6GB RAM / 128GB storage | colour=light blue,4,4,18049,20399,review,Colour equivalence: light blue / sky blue,L-019 L-084 L-201 L-478
+G-7a8e1ee146be53c3,Footwear,Trekline,runner 5,pack=1 | condition=new | uk=10 | colour=grey,1,1,2329,2329,singleton,,L-020
+G-de1b4fbb6e821395,Audio,Auralis,bass 700,pack=1 | condition=new | colour=black,1,1,2069,2069,singleton,,L-021
+G-5a52798d4cbc493b,Mobiles,Zentro,z5s,pack=1 | condition=new | network=unspecified | memory=4GB RAM / 64GB storage | colour=graphite,3,3,14619,16659,high,,L-022 L-036 L-055
+G-109657de2f278edb,Mobiles,Nexa,p7 pro,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=silver,4,4,25389,30539,high,,L-023 L-026 L-035 L-430
+G-e9d0e34237ea3d34,Mobiles,Zentro,z6,pack=1 | condition=new | network=unspecified | memory=6GB RAM / 128GB storage | colour=graphite,4,4,18439,21599,high,,L-024 L-059 L-239 L-254
+G-68c9e4ffb15f4d81,Mobiles,Nexa,p7 pro,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=black,2,2,25519,27379,high,,L-025 L-276
+G-af171a57564e5d06,Electronics,Volta,powergo slim,pack=1 | condition=new | mah=10000 | colour=white,1,1,1369,1369,singleton,,L-027
+G-803f122bfeafd670,Electronics,Volta,powergo slim,pack=1 | condition=new | mah=20000 | colour=white,6,6,1699,2029,high,,L-028 L-194 L-302 L-306 L-464 L-499
+G-d2b2f6be407c8ea4,Home,Hydra,steel,pack=1 | condition=new | ml=750 | colour=silver,4,4,859,959,high,,L-029 L-238 L-387 L-437
+G-7efdefdd0f635ae9,Footwear,Trekline,runner 4,pack=1 | condition=new | uk=9 | colour=navy,4,4,2319,2729,high,,L-030 L-162 L-243 L-414
+G-c782bdc7da147771,Home,Snuggle,cotton classic,pack=1 | condition=new | covers=2 | size=double | colour=indigo,4,4,869,919,high,,L-031 L-050 L-057 L-303
+G-e64efbc3edcd4707,Home,Hydra,steel,pack=2 | condition=new | ml=750 | colour=silver,2,2,1529,1639,high,,L-033 L-460
+G-53763189c525e09a,Wearables,Kairo,fit 3,pack=1 | condition=new | mm=45 | colour=black,4,4,3449,3839,high,,L-034 L-104 L-136 L-161
+G-ee1ae245062f96fd,Mobiles,Nexa,p7,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=black,6,6,18069,21119,review,Colour equivalence: black / midnight black,L-037 L-062 L-074 L-145 L-288 L-383
+G-f928c88c80aaafca,Footwear,Trekline,runner 5,pack=1 | condition=new | uk=7 | colour=navy,6,6,2299,2649,high,,L-038 L-081 L-103 L-298 L-338 L-351
+G-67949df2ed0f0a8d,Electronics,Volta,powergo slim,pack=1 | condition=new | mah=10000 | colour=black,3,3,1479,1589,high,,L-039 L-462 L-476
+G-f83d83dddb20fe5b,Audio,Auralis,buds 4,pack=1 | condition=new | colour=white,4,4,1979,2179,high,,L-042 L-226 L-304 L-453
+G-46db4cf707a5cfbb,Electronics,Volta,powergo,pack=1 | condition=new | mah=20000 | colour=black,4,4,1709,2019,high,,L-043 L-318 L-348 L-458
+G-2ea91718f5b9a660,Kitchen,Zest,crisp,pack=1 | condition=new | ml=6000 | colour=white,2,2,2979,3049,high,,L-044 L-333
+G-706453e986d2c5f7,Kitchen,Pristine,quickboil,pack=2 | condition=new | ml=1800,4,4,4789,5639,high,,L-045 L-139 L-293 L-339
+G-0738779fa5f9b2dc,Mobiles,Nexa,p7,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=silver,2,2,20559,20809,high,,L-046 L-237
+G-42d8a8783dfba55f,Mobiles,Nexa,note 11 pro,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=blue,3,3,28939,30569,review,Colour equivalence: blue / ocean blue,L-047 L-096 L-111
+G-9e44164cc217c042,Mobiles,Nexa,p8,pack=1 | condition=renewed | network=5G | memory=6GB RAM / 128GB storage | colour=blue,5,5,12969,15339,high,,L-048 L-101 L-231 L-452 L-475
+G-2e8564031ccfa342,Audio,Auralis,buds 3,pack=1 | condition=new | colour=lavender,4,4,1869,1949,high,,L-051 L-148 L-181 L-309
+G-06a0ac9cc6f4dd82,Kitchen,Zest,crisp,pack=1 | condition=new | ml=4000 | colour=black,1,1,2789,2789,singleton,,L-052
+G-ac6d575e84e2d0a1,Mobiles,Nexa,p7 pro,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=silver,4,4,25669,29269,high,,L-054 L-176 L-213 L-485
+G-4bfc493b64fcb525,Footwear,Trekline,runner 4,pack=1 | condition=new | uk=7 | colour=grey,6,6,2319,2719,high,,L-058 L-073 L-154 L-164 L-329 L-346
+G-a180375d409510db,Mobiles,Zentro,z5s,pack=1 | condition=new | network=unspecified | memory=6GB RAM / 128GB storage | colour=green,5,5,18489,20749,review,Colour equivalence: green / mint green,L-061 L-114 L-283 L-378 L-432
+G-818e1d55be7551bb,Home,Hydra,steel,pack=1 | condition=new | ml=1000 | colour=silver,3,3,889,969,high,,L-063 L-209 L-242
+G-61def2025fab5aea,Mobile Accessories,Shieldz,nexa p7 pro,pack=1 | condition=new | colour=transparent | shockproof cover=shockproof cover,3,3,319,359,high,,L-064 L-094 L-142
+G-1fc86ab9cdaa534b,Home,Hydra,steel,pack=1 | condition=new | ml=750 | colour=teal,3,3,829,989,high,,L-065 L-100 L-132
+G-f950a22336f41892,Mobiles,Nexa,p8,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=silver,4,4,19689,20799,high,,L-066 L-178 L-241 L-325
+G-df392ca88f0adc0b,Bags,Trekline,voyager 45,pack=1 | condition=new | colour=maroon,5,5,1639,1889,high,,L-067 L-085 L-229 L-251 L-327
+G-f33b3d2b6aad646f,Mobiles,Nexa,p7 pro,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=black,3,3,25349,28979,review,Colour equivalence: black / midnight black,L-068 L-200 L-310
+G-1803b751ec62de4b,Mobiles,Zentro,z5,pack=1 | condition=new | network=unspecified | memory=4GB RAM / 64GB storage | colour=light blue,2,2,15819,17559,high,,L-069 L-097
+G-39a91d605a5cbe0a,Audio,Auralis,buds 3 lite,pack=1 | condition=new | colour=lavender,2,2,1809,1819,high,,L-070 L-158
+G-9d844d1ea2fd4c87,Mobiles,Zentro,z6,pack=1 | condition=new | network=unspecified | memory=6GB RAM / 128GB storage | colour=green,4,4,18269,21909,review,Colour equivalence: green / mint green,L-071 L-258 L-316 L-326
+G-0932ff2652b7ced1,Wearables,Kairo,fit 2,pack=1 | condition=new | mm=45 | colour=pink gold,6,6,3369,3789,high,,L-072 L-166 L-210 L-369 L-397 L-463
+G-29e49783235c60ba,Footwear,Trekline,runner 5,pack=1 | condition=new | uk=9 | colour=grey,3,3,2619,2669,high,,L-075 L-223 L-290
+G-c8fd7f2df8f6a642,Electronics,Clickr,m200,pack=1 | condition=new | colour=black,4,4,1429,1529,high,,L-076 L-112 L-483 L-490
+G-38533a89b8db47a2,Electronics,Clickr,m200,pack=1 | condition=new | colour=grey,5,5,1409,1509,high,,L-077 L-165 L-323 L-357 L-363
+G-1bc6a92ec7fdb892,Electronics,Lumio,smartbulb,pack=1 | condition=new | watts=9,3,3,1389,1599,high,,L-078 L-086 L-320
+G-e7b905276408fa8f,Mobiles,Nexa,note 11,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=blue,2,2,19359,21129,review,Colour equivalence: blue / ocean blue,L-079 L-403
+G-18ebd3b270ec5388,Electronics,Lumio,smartbulb,pack=2 | condition=new | watts=12,2,2,2689,2829,high,,L-080 L-186
+G-5d7b44681fd7035e,Mobiles,Nexa,p7,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=silver,1,1,21469,21469,singleton,,L-082
+G-e1edc0675b9b6cad,Kitchen,Pristine,mixie pro,pack=1 | condition=new | jars=3 | watts=750,4,4,4609,5349,high,,L-083 L-133 L-140 L-336
+G-e6875bbde04bd8ab,Electronics,Lumio,vision 32,pack=1 | condition=new,3,3,1369,1569,high,,L-087 L-171 L-359
+G-b1f0ad2c16d089b1,Home,Snuggle,cotton classic,pack=1 | condition=new | covers=2 | size=king | colour=indigo,3,3,819,939,high,,L-088 L-294 L-361
+G-587f41e0a8cc1416,Electronics,Lumio,smartbulb,pack=2 | condition=new | watts=9,2,2,2469,2939,high,,L-089 L-444
+G-d9d3615c3b749c66,Bags,Trekline,voyager 35,pack=1 | condition=new | colour=black,3,3,1789,1869,high,,L-091 L-330 L-498
+G-1e55ff0a3be70e6b,Audio,Auralis,buds 3 lite,pack=1 | condition=new | colour=black,3,3,1819,1929,high,,L-092 L-179 L-220
+G-966ebd070653c28f,Audio,Auralis,buds 3 lite,pack=2 | condition=new | colour=lavender,2,2,3259,3929,high,,L-093 L-160
+G-fe0461299199de30,Mobiles,Nexa,note 11 pro,pack=1 | condition=renewed | network=5G | memory=8GB RAM / 256GB storage | colour=black,2,2,19229,21289,review,Colour equivalence: black / midnight black,L-095 L-385
+G-08c2a249963f3c19,Footwear,Trekline,trail 2,pack=1 | condition=new | uk=10 | colour=navy,3,3,2419,2629,high,,L-099 L-168 L-297
+G-87ffc6f0fa5cecd8,Wearables,Kairo,fit 2,pack=1 | condition=new | mm=45 | colour=black,6,6,3219,3779,high,,L-102 L-221 L-282 L-299 L-345 L-392
+G-4b14b6a42632be44,Mobiles,Zentro,z5,pack=1 | condition=new | network=unspecified | memory=6GB RAM / 128GB storage | colour=green,2,2,18379,20389,review,Colour equivalence: green / mint green,L-105 L-131
+G-30745ef788826939,Audio,Auralis,buds 3 lite,pack=1 | condition=new | colour=white,1,1,1839,1839,singleton,,L-106
+G-a8d6b511776446df,Kitchen,Zest,crisp,pack=1 | condition=new | ml=6000 | colour=black,5,5,2649,3179,high,,L-108 L-144 L-189 L-217 L-492
+G-6c5b53136efa0c32,Mobiles,Nexa,p7,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=blue,6,6,18599,21519,review,Colour equivalence: blue / ocean blue,L-109 L-196 L-274 L-319 L-441 L-454
+G-c516aee046d467c3,Footwear,Trekline,runner 4,pack=1 | condition=new | uk=7 | colour=navy,2,2,2589,2619,high,,L-110 L-206
+G-09539012af53f512,Kitchen,Pristine,mixie lite,pack=1 | condition=new | jars=3 | watts=750,5,5,3459,3949,high,,L-113 L-135 L-315 L-433 L-449
+G-d513fe84abdf6b5d,Electronics,Lumio,vision 43,pack=1 | condition=new,2,2,1379,1569,high,,L-115 L-257
+G-889b28ec7852c029,Electronics,Volta,powergo,pack=1 | condition=new | mah=10000 | colour=white,6,6,1359,1619,high,,L-118 L-128 L-314 L-386 L-445 L-481
+G-129d510f1b595f24,Mobiles,Zentro,z6,pack=1 | condition=new | network=unspecified | memory=4GB RAM / 64GB storage | colour=graphite,2,2,16069,16389,high,,L-120 L-451
+G-4f779c2b8c4aa079,Kitchen,Pristine,inducook,pack=1 | condition=new | watts=1600,6,6,2829,3179,high,,L-121 L-137 L-153 L-264 L-358 L-486
+G-a2f858f5f81167ec,Mobiles,Zentro,z5s,pack=1 | condition=new | network=unspecified | memory=6GB RAM / 128GB storage | colour=light blue,2,2,19159,19299,review,Colour equivalence: light blue / sky blue,L-124 L-252
+G-ee44a78fc2fb956b,Audio,Auralis,bass 500,pack=1 | condition=new | colour=red,4,4,1859,2109,high,,L-125 L-174 L-341 L-435
+G-330dfee3d49438ba,Footwear,Trekline,trail 2,pack=1 | condition=new | uk=8 | colour=navy,3,3,2309,2469,high,,L-126 L-376 L-398
+G-2a103d5563b154d9,Audio,Auralis,buds 4,pack=1 | condition=new | colour=black,3,3,1949,2129,high,,L-127 L-187 L-491
+G-8fe7452aa51638ae,Mobiles,Nexa,note 11 pro,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=blue,3,3,27239,28739,review,Colour equivalence: blue / ocean blue,L-129 L-193 L-332
+G-7d4eba5d26204329,Home,Snuggle,cotton classic,pack=1 | condition=new | covers=2 | size=double | colour=white,4,4,849,919,high,,L-130 L-212 L-367 L-484
+G-bd6c44a65121f07f,Footwear,Trekline,trail 2,pack=1 | condition=new | uk=7 | colour=grey,2,2,2549,2629,high,,L-138 L-409
+G-18e3023aa82fb2c0,Mobiles,Zentro,z5,pack=1 | condition=new | network=unspecified | memory=4GB RAM / 64GB storage | colour=graphite,2,2,14869,16299,high,,L-141 L-472
+G-fc7dad16b3b46013,Footwear,Trekline,runner 4,pack=1 | condition=new | uk=9 | colour=grey,3,3,2399,2749,high,,L-146 L-208 L-228
+G-ada49267bf795499,Electronics,Volta,powergo slim,pack=2 | condition=new | mah=20000 | colour=black,3,3,3429,3649,high,,L-147 L-287 L-423
+G-df1905e2be309fd5,Footwear,Trekline,runner 5,pack=1 | condition=new | uk=7 | colour=grey,5,5,2279,2719,high,,L-149 L-169 L-246 L-371 L-442
+G-47850a276c934161,Mobiles,Nexa,p8,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=black,1,1,18789,18789,singleton,,L-150
+G-966ed9ba43595b28,Wearables,Kairo,fit 2 max,pack=1 | condition=renewed | mm=41 | colour=black,1,1,3369,3369,singleton,,L-151
+G-a236ff2375dd9c39,Footwear,Trekline,runner 5,pack=1 | condition=new | uk=9 | colour=navy,3,3,2309,2729,high,,L-152 L-446 L-461
+G-4d03cabba12fafa3,Mobiles,Zentro,z5s,pack=1 | condition=new | network=unspecified | memory=4GB RAM / 64GB storage | colour=light blue,2,2,16409,17359,high,,L-155 L-317
+G-d920543fc47402b7,Footwear,Trekline,trail 2,pack=1 | condition=new | uk=9 | colour=navy,3,3,2369,2669,high,,L-156 L-301 L-347
+G-009a9643be0ad2d4,Kitchen,Pristine,quickboil steel,pack=1 | condition=new | ml=1200,1,1,3179,3179,review,Check Steel edition against G-70f1f7ba53f177a0,L-159
+G-6e8a42cc52a6421a,Electronics,Volta,powergo,pack=1 | condition=new | mah=10000 | colour=black,2,2,1359,1629,high,,L-167 L-372
+G-7c98ef272242896b,Home,Hydra,steel,pack=1 | condition=new | ml=1000 | colour=teal,4,4,949,989,high,,L-173 L-222 L-235 L-277
+G-7cb8bdde5c4be4c5,Wearables,Kairo,fit 2 max,pack=1 | condition=new | mm=45 | colour=pink gold,2,2,4559,4779,high,,L-177 L-263
+G-34e544530c5d42a4,Home,Snuggle,cotton classic,pack=1 | condition=new | covers=2 | size=king | colour=grey,3,3,859,919,high,,L-180 L-384 L-500
+G-8801fd448c20e23f,Footwear,Trekline,trail 2,pack=1 | condition=new | uk=8 | colour=grey,4,4,2519,2669,high,,L-184 L-256 L-322 L-406
+G-791385489105b637,Electronics,Volta,powergo slim,pack=2 | condition=new | mah=10000 | colour=white,4,4,2499,2789,high,,L-185 L-214 L-356 L-436
+G-599e5c2525ae7094,Footwear,Trekline,trail 2,pack=1 | condition=new | uk=9 | colour=grey,1,1,2699,2699,singleton,,L-190
+G-cf2a42c2131fb5c6,Mobiles,Nexa,p7,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=blue,2,2,19309,19329,high,,L-191 L-388
+G-56a22eb71432b9f6,Mobiles,Nexa,note 11,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=black,4,4,19339,20869,review,Colour equivalence: black / midnight black,L-192 L-328 L-360 L-494
+G-15c6a5a1a5899eb0,Wearables,Kairo,band 5,pack=1 | condition=new | colour=teal,1,1,3769,3769,singleton,,L-195
+G-11a8a84dc01ac1c0,Wearables,Kairo,fit 3,pack=1 | condition=renewed | mm=41 | colour=pink gold,3,3,2369,2649,review,Colour equivalence: pink gold / rose gold,L-197 L-278 L-480
+G-fe8b76a0edb22cf5,Home,Snuggle,cotton classic,pack=2 | condition=new | covers=2 | size=king | colour=white,3,3,1589,1769,high,,L-198 L-307 L-408
+G-b9cbe2531b7f7634,Wearables,Kairo,fit 2 max,pack=1 | condition=new | mm=45 | colour=black,1,1,4789,4789,singleton,,L-199
+G-d94f4d813ed8ff24,Mobiles,Nexa,note 11 pro,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=black,4,4,26469,30709,review,Colour equivalence: black / midnight black,L-203 L-273 L-324 L-416
+G-15bdfa7566b81dd8,Bags,Trekline,voyager 35,pack=1 | condition=new | colour=olive,2,2,1669,1839,high,,L-205 L-255
+G-ca666d9f51100499,Bags,Trekline,voyager 35,pack=1 | condition=new | colour=maroon,1,1,1819,1819,singleton,,L-207
+G-5f6edd0fa2d41013,Wearables,Kairo,fit 3,pack=1 | condition=new | mm=45 | colour=pink gold,1,1,3279,3279,singleton,,L-211
+G-18046a4998d9da4c,Mobiles,Zentro,z6,pack=1 | condition=new | network=unspecified | memory=4GB RAM / 64GB storage | colour=light blue,1,1,17469,17469,singleton,,L-215
+G-62e14a69ec910a2e,Mobiles,Nexa,p7 pro,pack=1 | condition=renewed | network=5G | memory=8GB RAM / 256GB storage | colour=blue,3,3,20269,21459,review,Colour equivalence: blue / ocean blue,L-218 L-269 L-344
+G-e272a78404d9dfac,Mobiles,Nexa,p7 pro,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=blue,4,4,26949,30439,review,Colour equivalence: blue / ocean blue,L-219 L-284 L-391 L-410
+G-92da288d8078299a,Electronics,Volta,powergo,pack=1 | condition=new | mah=20000 | colour=white,5,5,1759,2039,high,,L-224 L-265 L-421 L-455 L-493
+G-144a5b381329095f,Footwear,Trekline,runner 5,pack=1 | condition=new | uk=8 | colour=grey,1,1,2389,2389,singleton,,L-225
+G-dc433c6683a38900,Wearables,Kairo,fit 2 max,pack=1 | condition=new | mm=41 | colour=black,1,1,4629,4629,singleton,,L-227
+G-ec0ce354099598dc,Audio,Auralis,bass 700,pack=1 | condition=new | colour=red,1,1,2029,2029,singleton,,L-230
+G-70f1f7ba53f177a0,Kitchen,Pristine,quickboil,pack=1 | condition=new | ml=1200,3,3,2729,3089,review,Check Steel edition against G-009a9643be0ad2d4,L-232 L-240 L-428
+G-4fd6db434a9b6bd2,Wearables,Kairo,band 5,pack=1 | condition=new | colour=black,4,4,3149,3829,high,,L-233 L-289 L-313 L-404
+G-54bb2b4c16a4e773,Footwear,Trekline,runner 4,pack=1 | condition=new | uk=10 | colour=navy,1,1,2379,2379,singleton,,L-234
+G-2618cb2b6d7b272d,Mobiles,Nexa,note 11,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=blue,1,1,19389,19389,singleton,,L-244
+G-a45463cedb8335ed,Home,Snuggle,cotton classic,pack=1 | condition=new | covers=2 | size=double | colour=grey,5,5,849,929,high,,L-245 L-261 L-352 L-393 L-422
+G-1392a3ac07fd1be7,Kitchen,Pristine,mixie pro,pack=1 | condition=new | jars=3 | watts=500,2,2,4109,4189,high,,L-247 L-373
+G-a14f60ac2c0fd37d,Electronics,Lumio,vision 55,pack=1 | condition=new,1,1,2249,2249,singleton,,L-248
+G-0a6ab3283fd08928,Mobiles,Nexa,p7,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=black,5,5,18239,21649,review,Colour equivalence: black / midnight black,L-249 L-291 L-311 L-412 L-473
+G-767569401edde0a7,Audio,Auralis,bass 700,pack=2 | condition=new | colour=red,1,1,3239,3239,singleton,,L-253
+G-35b7cd263427dfce,Mobiles,Nexa,note 11,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=black,3,3,19579,21879,review,Colour equivalence: black / midnight black,L-259 L-266 L-343
+G-fb0251d98238397d,Mobiles,Nexa,note 11,pack=1 | condition=renewed | network=5G | memory=8GB RAM / 256GB storage | colour=blue,5,5,13269,15149,review,Colour equivalence: blue / ocean blue,L-262 L-305 L-349 L-405 L-439
+G-733d32ccae38dc55,Audio,Auralis,bass 500,pack=1 | condition=new | colour=black,2,2,1879,1959,high,,L-267 L-285
+G-eebfe20459d48218,Footwear,Trekline,runner 4,pack=1 | condition=new | uk=8 | colour=navy,3,3,2309,2699,high,,L-271 L-340 L-407
+G-e401f9c086c0428a,Mobiles,Nexa,p8,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=blue,2,2,18749,20399,high,,L-272 L-400
+G-2514a697015e4c5d,Mobiles,Zentro,z5,pack=1 | condition=new | network=unspecified | memory=6GB RAM / 128GB storage | colour=light blue,1,1,20069,20069,singleton,,L-279
+G-53c17096daa4dc1a,Mobiles,Nexa,note 11 pro,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=silver,6,6,24939,27399,high,,L-280 L-312 L-342 L-366 L-427 L-469
+G-f94fc334f1dab60e,Home,Snuggle,cotton classic,pack=1 | condition=new | covers=2 | size=king | colour=white,5,5,829,959,high,,L-281 L-413 L-440 L-448 L-489
+G-59780cce336d2838,Mobiles,Zentro,z6,pack=1 | condition=new | network=unspecified | memory=4GB RAM / 64GB storage | colour=green,3,3,16549,17589,high,,L-286 L-395 L-424
+G-cb3fd75dd30d87fb,Mobiles,Nexa,p8,pack=1 | condition=new | network=5G | memory=8GB RAM / 256GB storage | colour=blue,1,1,18649,18649,singleton,,L-292
+G-fbdf5b703ba4cf55,Mobile Accessories,Shieldz,zentro z5,pack=1 | condition=new | colour=transparent | shockproof cover=shockproof cover,1,1,239,239,singleton,,L-295
+G-39cfb0f76c832e43,Home,Hydra,steel,pack=1 | condition=new | ml=1000 | colour=black,1,1,939,939,singleton,,L-308
+G-94244675a17600a2,Mobiles,Nexa,p7 pro,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=blue,1,1,28129,28129,singleton,,L-321
+G-2f4476d063d2b334,Footwear,Trekline,trail 2,pack=1 | condition=new | uk=10 | colour=grey,2,2,2369,2599,high,,L-331 L-364
+G-b8c6bfdc8e7d892e,Audio,Auralis,buds 3,pack=1 | condition=new | colour=white,3,3,1929,2159,high,,L-334 L-459 L-482
+G-59a4facf9654485c,Wearables,Kairo,fit 2 max,pack=1 | condition=new | mm=41 | colour=pink gold,1,1,4669,4669,singleton,,L-355
+G-7f51f37c536f2970,Mobiles,Nexa,note 11,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=silver,1,1,21949,21949,singleton,,L-370
+G-4a55ed937ed48507,Mobiles,Zentro,z5s,pack=1 | condition=new | network=unspecified | memory=6GB RAM / 128GB storage | colour=graphite,4,4,19079,20309,high,,L-374 L-375 L-465 L-495
+G-c06bc815cc1eed46,Electronics,Volta,powergo,pack=2 | condition=new | mah=20000 | colour=white,2,2,3399,3459,high,,L-377 L-420
+G-0ece536f4e534744,Kitchen,Pristine,quickboil steel,pack=1 | condition=new | ml=1800,1,1,3019,3019,review,Check Steel edition against G-035e58a7398f1143,L-379
+G-3dd5a523ec1d2e4b,Mobiles,Zentro,z5,pack=1 | condition=new | network=unspecified | memory=4GB RAM / 64GB storage | colour=green,2,2,14509,16309,review,Colour equivalence: green / mint green,L-380 L-443
+G-7559a94aae6fca38,Mobiles,Nexa,note 11 pro,pack=1 | condition=renewed | network=5G | memory=8GB RAM / 256GB storage | colour=blue,1,1,17739,17739,singleton,,L-381
+G-d60b19d290d7c16c,Kitchen,Pristine,inducook,pack=1 | condition=new | watts=2000,1,1,2909,2909,singleton,,L-390
+G-035e58a7398f1143,Kitchen,Pristine,quickboil,pack=1 | condition=new | ml=1800,1,1,2919,2919,review,Check Steel edition against G-0ece536f4e534744,L-394
+G-ce1691d24b34dece,Footwear,Trekline,trail 2,pack=1 | condition=new | uk=7 | colour=navy,1,1,2339,2339,singleton,,L-399
+G-4342463440c42227,Footwear,Trekline,runner 5,pack=1 | condition=new | uk=8 | colour=navy,1,1,2449,2449,singleton,,L-402
+G-e69ff4af0c2cfff0,Kitchen,Pristine,mixie lite,pack=1 | condition=new | jars=3 | watts=500,3,3,2739,3029,high,,L-411 L-431 L-447
+G-dea9371b3e4effe6,Wearables,Kairo,fit 3,pack=1 | condition=new | mm=41 | colour=black,1,1,3539,3539,singleton,,L-415
+G-ae1492ffe4dd15ba,Footwear,Trekline,runner 5,pack=1 | condition=new | uk=10 | colour=navy,1,1,2709,2709,singleton,,L-417
+G-5b6c8fb27a45b2a6,Mobiles,Nexa,p8,pack=1 | condition=new | network=5G | memory=6GB RAM / 128GB storage | colour=silver,1,1,20549,20549,singleton,,L-418
+G-3d9a062759499291,Home,Hydra,steel,pack=1 | condition=new | ml=750 | colour=black,2,2,909,929,review,Colour equivalence: black / matte black,L-419 L-468
+G-31813d9a3a39894b,Wearables,Kairo,fit 2,pack=1 | condition=new | mm=41 | colour=black,1,1,3619,3619,singleton,,L-429
+G-70b83f731b416be6,Kitchen,Zest,crisp,pack=1 | condition=new | ml=4000 | colour=white,1,1,2709,2709,singleton,,L-434
+G-6d1ff32022556dd2,Mobiles,Zentro,z5s,pack=1 | condition=new | network=unspecified | memory=4GB RAM / 64GB storage | colour=green,1,1,14649,14649,singleton,,L-438
+G-c53af1cfa1171134,Wearables,Kairo,fit 2,pack=1 | condition=new | mm=41 | colour=pink gold,2,2,3269,3519,review,Colour equivalence: pink gold / rose gold,L-474 L-479
+G-ef5e63f674fd825d,Wearables,Kairo,fit 3,pack=1 | condition=new | mm=41 | colour=pink gold,1,1,3709,3709,singleton,,L-487

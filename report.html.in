@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duplicate Listing Finder · Matchflow</title>
+<style>{{styles.css}}</style>
+<script>
+try { if (localStorage.getItem('matchflow-theme') === 'light') document.documentElement.dataset.theme='light' } catch {}
+</script>
+</head>
+<body>
+<canvas id="dotField" aria-hidden="true"></canvas>
+<header>
+  <div class="wrap top">
+    <button class="brand" aria-label="Matchflow overview" id="home">
+      <svg width="35" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <defs><linearGradient id="logo" x2=".85" y2="1"><stop stop-color="#c4b5ff"/><stop offset=".9" stop-color="#8253ff"/></linearGradient></defs>
+        <path d="M2 22 18 30 34 22V26L18 34 2 26Z" fill="#7951ff"/>
+        <path d="M2 15 18 23 34 15V19L18 27 2 19Z" fill="#a88aff"/>
+        <path d="M2 11 18 2 34 11 18 20Z" fill="url(#logo)"/>
+        <path d="M12 11 18 7.7 24 11 18 14.3Z" fill="#2a195d"/>
+      </svg>Matchflow
+    </button>
+    <nav aria-label="Dashboard">
+      <button data-view="overview" aria-current="page"><i data-icon="grid"></i>Overview</button>
+      <button data-view="analytics"><i data-icon="chart"></i>Analytics</button>
+      <button data-view="review"><i data-icon="flag"></i>Review queue <span id="queueCount"></span></button>
+    </nav>
+    <div class="actions">
+      <button class="iconBtn" id="motion" aria-label="Pause animation"></button>
+      <button class="iconBtn" id="theme" aria-label="Switch theme"></button>
+      <div class="menu">
+        <button id="export" class="primary" aria-label="Export CSV" aria-expanded="false" aria-controls="downloads"><i data-icon="download"></i><span>Export CSV</span><i data-icon="down"></i></button>
+        <div id="downloads" class="popover" hidden>
+          <a download href="groups.csv"><i data-icon="stack"></i>Group assignments</a>
+          <a download href="products.csv"><i data-icon="box"></i>Product summary</a>
+          <a download href="review.csv"><i data-icon="flag"></i>Review queue</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="overview">
+    <div id="hero">
+      <canvas aria-hidden="true" id="wave"></canvas>
+      <div class="intro">
+        <div class="status"><b></b>Analysis complete</div>
+        <h1>Duplicate Listing Finder</h1>
+        <div id="meta"></div>
+      </div>
+    </div>
+    <div id="metrics"></div>
+  </section>
+  <section id="analytics" hidden></section>
+  <section id="review" hidden>
+    <div class="eyebrow"><i data-icon="flag"></i>Manual review</div>
+    <h1>Review queue</h1>
+    <p id="reviewText"></p>
+  </section>
+  <section id="catalog">
+    <div class="toolbar">
+      <div class="heading"><h2 id="tableTitle">Product groups</h2><span id="count" role="status"></span></div>
+      <label class="field search"><i data-icon="search"></i>
+        <input id="query" type="search" autocomplete="off" aria-label="Search groups, listings and sellers" placeholder="Search products, IDs, sellers…">
+        <kbd>/</kbd>
+      </label>
+      <label class="field select"><i data-icon="category"></i><span id="categoryLabel">All categories</span>
+        <i data-icon="down"></i><select id="category" aria-label="Category"><option value="">All categories</option></select>
+      </label>
+      <div class="menu">
+        <button id="filters" class="field" aria-expanded="false" aria-controls="filterMenu"><i data-icon="filter"></i>Filters<span id="active"></span></button>
+        <div class="popover" id="filterMenu" hidden>
+          <label for="mode">Show groups</label>
+          <select id="mode">
+            <option value="all">All groups</option><option value="multiple">Duplicates</option>
+            <option value="single">Single listings</option><option value="review">Needs review</option>
+            <option value="high">High confidence</option>
+          </select>
+          <label for="order">Sort by</label>
+          <select id="order">
+            <option value="default">Original order</option><option value="name">Product A–Z</option>
+            <option value="many">Most listings</option><option value="low">Lowest price</option>
+            <option value="high">Highest price</option><option value="spread">Largest price gap</option>
+          </select>
+          <button class="textBtn" id="clear">Reset all filters</button>
+        </div>
+      </div>
+    </div>
+    <div id="chips"></div>
+    <div class="panel results">
+      <div class="columns tableHead">
+        <button data-sort="name">Product <i data-icon="sort"></i></button>
+        <span>Category</span>
+        <button data-sort="many">Listings <i data-icon="sort"></i></button>
+        <button data-sort="low">Price range <i data-icon="sort"></i></button>
+        <span>Confidence</span><span></span>
+      </div>
+      <div id="groups"></div>
+      <div id="empty" hidden><i data-icon="search"></i><h3>No matching groups</h3><button class="textBtn" id="reset">Clear search and filters</button></div>
+      <div class="bottom"><span id="range"></span><div id="pages"></div></div>
+    </div>
+    <p class="note" id="evidence"></p>
+  </section>
+</main>
+<dialog id="drawer" aria-labelledby="drawerTitle">
+  <div class="drawerHead"><strong>Group details</strong><button id="close" class="iconBtn" aria-label="Close details" autofocus><i data-icon="close"></i></button></div>
+  <div id="detail"></div>
+</dialog>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+'use strict';
+{{icons.js}}
+{{dashboard.js}}
+{{dots.js}}
+{{wave.js}}
+</script>
+</body>
+</html>
